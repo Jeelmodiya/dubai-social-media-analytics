@@ -11,6 +11,8 @@ I made this project to connect my social media design work with basic data analy
 - `data/sample_campaigns.csv` — 12 sample social media posts with reach, likes, comments, shares, saves, profile visits and leads
 - `sql/queries.sql` — SQL queries to compare content types, find top posts by leads, and check profile-visit-to-lead conversion
 - `analysis.py` — a simple Python script (no extra libraries needed) that reads the CSV and prints a summary
+- `make_charts.py` — creates the charts below from the sample data
+- `charts/` — chart images used in this README
 
 ## How to run the Python analysis
 
@@ -25,6 +27,10 @@ python3 analysis.py
 - Reels brought the most leads per post (27.2 on average)
 - The top post by leads was the AI property video reel (42 leads)
 
+![Engagement rate by content type](charts/engagement-rate-by-content-type.png)
+
+![Leads per post by content type](charts/leads-per-post-by-content-type.png)
+
 ## What I learned
 
 - How to calculate engagement rate instead of only looking at likes
@@ -33,7 +39,6 @@ python3 analysis.py
 
 ## Next steps
 
-- Add charts for engagement by content type
 - Practise the same queries in MySQL
 - Replace the sample data with my own Instagram post data
 
